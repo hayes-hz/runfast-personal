@@ -1,0 +1,11 @@
+{
+  "versionCode": 100,
+  "versionName": "3.3.0",
+  "url": "https://github.com/huerz/runfast/releases/download/v3.3.0/Runfast-v3.3.0.apk",
+  "urls": [
+    "https://github.com/huerz/runfast/releases/download/v3.3.0/Runfast-v3.3.0.apk",
+    "https://gh-proxy.com/https://github.com/huerz/runfast/releases/download/v3.3.0/Runfast-v3.3.0.apk"
+  ],
+  "changelog": "1. 绘制地图支持 13-20 级浮点缩放
+2. 更新分发已迁移到 huerz/runfast。此地址为自动跳转，无需手动改。"
+}
